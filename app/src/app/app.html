@@ -1,0 +1,15 @@
+<!--APP COMPONENT-->
+<div style="border:2px solid #222; padding:12px; margin:12px 0;">
+<h2 style="margin-top:0;">APP COMPONENT (genitore)</h2>
+
+</div>
+<app-post
+*ngFor="let p of caio"
+[titolo]="p.titolo"
+[testo]="p.testo">
+</app-post>
+<ng-template #bloccoArrayVuoto>
+  <div style="border: 1px dashed #ccc; padding: 20px; text-align: center; margin-top: 20px;">
+    <p>Nessun post disponibile</p>
+  </div>
+</ng-template>
